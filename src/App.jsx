@@ -1,13 +1,13 @@
 import React from 'react';
 //import logo from './logo.svg';
 import './App.css';
-import { Button, Jumbotron } from 'reactstrap';
+import { Button } from 'reactstrap';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <Jumbotron>
+        <div className="p-5 mb-4 bg-light rounded-3">
           <h1 className="App-title">
             <span role="img" aria-label="UmbrellaFire">☔🔥☔</span>
           </h1>
@@ -19,9 +19,10 @@ function App() {
             color= "primary"
             size="lg"
             active
-            class="btn btn-primary"
+            className="btn btn-primary"
             href="https://airtable.com/shrFam7a6yzHCLXk2"
-            target="_blank">
+            target="_blank"
+            rel="noopener noreferrer">
               Founders
             </Button>{' '}
 
@@ -30,7 +31,7 @@ function App() {
             color= "primary"
             size="lg"
             active
-            class="btn btn-primary"
+            className="btn btn-primary"
             href="https://airtable.com/shrrJDuLj2R9hINCt"
             target="_blank"
             rel="noopener noreferrer"
@@ -38,7 +39,7 @@ function App() {
               Investors
             </Button>
           </div>
-        </Jumbotron>
+        </div>
       </header>
     </div>
   );
